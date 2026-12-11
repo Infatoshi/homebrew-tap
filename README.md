@@ -1,5 +1,15 @@
 # Infatoshi's Homebrew tap
 
+## Lapis
+
+```bash
+brew install --cask infatoshi/tap/lapis
+```
+
+Installs the Developer ID-signed and Apple-notarized `Lapis.app` (Apple silicon, macOS 14+) and links `lapisd`. Source and release notes live at <https://github.com/Infatoshi/lapis.rs>.
+
+## Phonon
+
 ```bash
 brew install --cask infatoshi/tap/phonon
 phonon
