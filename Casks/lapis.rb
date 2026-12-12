@@ -1,6 +1,6 @@
 cask "lapis" do
-  version "0.1.4"
-  sha256 "7966700ef394a986122862f6e6bfff68d6ffe2b42b4f48c2b81f78c433747609"
+  version "0.1.5"
+  sha256 "fceb33dd82a478dca565f9e208eda9277418b0ea294dac65133fc1feca798b7f"
 
   url "https://github.com/Infatoshi/lapis.rs/releases/download/v#{version}/Lapis.dmg"
   name "Lapis"
