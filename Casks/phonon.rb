@@ -1,6 +1,6 @@
 cask "phonon" do
-  version "1.6.1"
-  sha256 "e9f1cd155136754c874fc26ab710fb197edb83aa7c6e2b9382b2359a0b83b450"
+  version "1.7.0"
+  sha256 "0ba5794b6f1ba36c859d3f7fe488f60b811769626c1ba80079317d3253716ef6"
 
   url "https://github.com/Infatoshi/phonon/releases/download/v#{version}/Phonon.dmg"
   name "Phonon"
