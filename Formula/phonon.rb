@@ -1,8 +1,8 @@
 class Phonon < Formula
   desc "Fast, local, open-source voice typing for macOS"
   homepage "https://phonon.sh"
-  url "https://github.com/Infatoshi/phonon/archive/refs/tags/v1.5.0.tar.gz"
-  sha256 "1d2d93b409b757bfd7503c8f7cd76c5108d8927ae855dc4bc00aac14a2fc85fc"
+  url "https://github.com/Infatoshi/phonon/archive/refs/tags/v1.8.0.tar.gz"
+  sha256 "1488e8fefa2c13fef44ff3f2c68dcbcbca3c0bfb3f2bd0207a2198542057794b"
   license "GPL-3.0-only"
 
   depends_on "rust" => :build
